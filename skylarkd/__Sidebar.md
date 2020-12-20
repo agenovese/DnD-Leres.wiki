@@ -1,6 +1,6 @@
 Nation | Kingdom of Skylark
 ------------ | --------
-motto | krǫptugr ásamt (Stronger Together
+motto | krǫptugr ásamt (Stronger Together)
 Capital | City of Skylark
 Largest City | City of Skylark
 Official languages | Common, Elven
