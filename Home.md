@@ -1,3 +1,5 @@
-Welcome to the DnD-Leres wiki!
+Welcome to the Leres wiki!
 
-This wiki will describe the campaign world for the D&D 5e campaign I'm running (and will possibly re-use in the future).
+- Geography
+- Theology
+- Organizations (excluding govenments)
