@@ -24,3 +24,6 @@ There are nine major planes of existence, each of which has some, potentially in
     - Alfheim (Feywild, Shadowfel, Limbo,)
     - Svartalheim (Acheron, Mechanus, Arcadia)
     - Helheim (Carceri, Hades, Gehenna)
+
+
+Note - The cosmology and theology of the campaign are loosely based on Norse mythology. It is not, nor is it intended to be, historically accurate or consistent with the actual myths.
