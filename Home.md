@@ -1,5 +1,5 @@
 Welcome to the Leres wiki!
 
-- Geography
+- [[Geography]]
 - Theology
 - Organizations (excluding govenments)
