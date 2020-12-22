@@ -12,7 +12,7 @@
 
 # Cosmology
 
-There are nine major planes of existence, each of which has some, potentially infinite, number of sub-planes. The planes are listed below, with the related D&D 5e Plane(s) in parenthesis.
+There are nine major planes of existence, each of which has some, potentially infinite, number of sub-planes or demi-planes. The planes are listed below, with the related D&D 5e Plane(s) in parenthesis.
 
 - Planes of Existence
     - Midgard (Prime Matereal Planes)
