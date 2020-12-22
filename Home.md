@@ -1,6 +1,6 @@
 Welcome to the Leres wiki!
 
 - [[Geography]]
-- [[Theology & Cosmology]]
+- [[Theology and Cosmology]]
 - Organizations (excluding govenments)
 - People of Interest
