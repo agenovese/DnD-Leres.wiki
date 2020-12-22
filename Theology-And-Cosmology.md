@@ -1,21 +1,21 @@
 # Theology
 - Tales
-    - Creation
-    - Ragnarok
+    - [[Creation]]
+    - [[Ragnarok]]
 - Gods
-    - Nornir (The fates)
-    - Aesir (Human Gods)
-    - Vanir (Elven Gods)
-    - Dvergir (Dwarven Gods)
-    - Jotun (Giant Gods)
-    - Valkyre (Celestial Servants)
+    - Nornir (The fates, True Neutral)
+    - Aesir (Human Gods, Mostly LG/NG)
+    - Vanir (Elven Gods, Mostly CG/NG)
+    - Dvergir (Dwarven Gods, Mostly some variety of Neutral)
+    - Jotun (Giant Gods, Mostly some variety of Evil)
+    - Valkyre (Celestial Servants, Alignment depends on their Patron)
 
 # Cosmology
 
 There are nine major planes of existence, each of which has some, potentially infinite, number of sub-planes or demi-planes. The planes are listed below, with the related D&D 5e Plane(s) in parenthesis.
 
 - Planes of Existence
-    - Midgard (Prime Matereal Planes)
+    - Midgard (Prime Material Planes)
     - Niflheim (Astral, Ethereal)
     - Muspelheim (The Elemental Planes)
     - Asgard (Mount Celestia, Bytopia, Elysium) 
