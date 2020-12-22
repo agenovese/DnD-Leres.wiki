@@ -3,7 +3,7 @@
     - [[Creation]]
     - [[Ragnarok]]
 - Gods
-    - Nornir (The fates, True Neutral)
+    - [[Nornir]] (The fates, True Neutral)
     - Aesir (Human Gods, Mostly LG/NG)
     - Vanir (Elven Gods, Mostly CG/NG)
     - Dvergir (Dwarven Gods, Mostly some variety of Neutral)
