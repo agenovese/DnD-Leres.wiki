@@ -1,15 +1,18 @@
-Nation | Kingdom of Skylark
------------- | --------
-motto | krǫptugr ásamt (Stronger Together)
-Capital | City of Skylark
-Largest City | City of Skylark
-Official languages | Common, Elven
-Races | 67% Human <BR>17% Elven <BR>7% Half-Elven <BR>4% Halfling <BR>3% Dwarven <BR>1% Gnomish <BR>1% Other <BR>
-Religion | Primarily Tyr and Freya, no restrictions
-Demonym(s) | Skylarkan
-Government | Elective monarchy	
-Monarch | Raziel Fortwyth II
-Parliament | Council of Theigns<BR>Council of Commons
-Area | 1.5M miles<sup>2</sup>
-Population | 2.9M
-Currency | Dragons (Platinum) <BR>Crowns (Gold) <BR>Theigns (Silver) <BR>Pennies (Copper)
+City | City of Llurhore
+---- | --------
+motto | vanessë lissëyë (Beauty and grace)
+**Geography** | 
+Country | Kingdom of Skylark
+Province | Llurhore County
+Districts| Old District<BR>North Bank<BR>The Orchards<BR>Golden Hook<BR>Longcrown<BR>Haunted Warf<BR>Castle Town<BR>Purple Docks<BR>West District<BR>Purple Barrow<BR>Salt Steps
+**Society** |
+Demonym | Llurhoran
+Races | 37% Human<BR>37% Elven<BR>17% Half-Elven<BR>4% Halfling<BR>3% Dwarven<BR>1% Gnomish<BR>1% Other
+Religions | Major temples to Tyr and Freya, smaller shrines to Odin and Moradin
+**Commerce** |
+Imports | Grain, livestock, leather, ore, timber, and exotic goods from other lands
+Exports | Ale, arms, cloth, fish, furnishings, leather goods, pottery, refined metals, and all other sorts of finished goods
+**Politics** |
+Gov't type | Provincial Governer and City Council composed of 5 Theigns and 5 Commoners
+
+
