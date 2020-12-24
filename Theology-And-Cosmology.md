@@ -4,15 +4,15 @@
     - [[Ragnarok]]
 - Gods
     - [[Nornir]] (The fates, True Neutral)
-    - Aesir (Human Gods, Mostly LG/NG)
-    - Vanir (Elven Gods, Mostly CG/NG)
+    - Aesir (Human and Halfling Gods, Mostly LG/NG)
+    - Vanir (Elven and Gnomish Gods, Mostly CG/NG)
     - Dvergir (Dwarven Gods, Mostly some variety of Neutral)
     - Jotun (Giant Gods, Mostly some variety of Evil)
     - Valkyre (Celestial Servants, Alignment depends on their Patron)
 
 # Cosmology
 
-There are nine major planes of existence, each of which has some, potentially infinite, number of sub-planes or demi-planes. The planes are listed below, with the related D&D 5e Plane(s) in parenthesis.
+There are nine major planes of existence, each of which has some, potentially infinite, number of demi-planes. The planes are listed below, with the related D&D 5e Plane(s) in parenthesis.
 
 - Planes of Existence
     - Midgard (Prime Material Planes)
