@@ -14,3 +14,16 @@ Skylark is the only kingdom currently where laws are meant to apply equally, and
 In modern times, Skylark is an ally of the Khizian Empire of the Dwarves on the northern side of the Cairgon Ranges, and their northern neighbour, the halfling Kingdom of Cumemria. They are neutral with the Soutlandian Tsardom to their northwest, a relationship that remains cool due to Skylark's objections to the Tsardom's treatment of their non-human citizens and their support and recognition of the Cumemrian republic who separated from the Tsardom only a few human generations ago. Skylark remains in a state of perpetual war with the Hordes of Grirong to the east, fighting off incursions and taking back land in minor skirmishes every few years. While officially there is no diplomatic position with regards to the Timouthian Theocracy, the general opinion is that if their Priest-King is ever successful in pacifying the Orcs of Kuzg there will be a conflict with the Theocracy, and it's likely that Skylark is closely watching the situation on Leres' Western continent.
 
 Skylark is fairly free of religious persecution, while there are cults that are actively banned it is due to the actions of the group as opposed to their beliefs. The beliefs of its native peoples are primarily focused on the Gods Tyr and Freya, with smaller followings of Baldur and Odin.
+
+# Provinces & Cities
+- Larkshire
+    - City of Skylark
+- Himmarshire
+    - Township of Oakhurst
+- Llurhore County
+    - [[City of Llurhore]]
+    - City of O'anzitnc
+    - Township of Ealuminore
+- Reirlonle Prefecture
+    - Village of Parabour
+- Himydr Tribal Lands
