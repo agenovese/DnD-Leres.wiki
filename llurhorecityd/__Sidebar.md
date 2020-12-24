@@ -13,6 +13,6 @@ Religions | Major temples to Tyr and Freya, smaller shrines to Odin and Moradin
 Imports | Grain, livestock, leather, ore, timber, and exotic goods from other lands
 Exports | Ale, arms, cloth, fish, furnishings, leather goods, pottery, refined metals, and all other sorts of finished goods
 **Politics** |
-Gov't type | Provincial Governer and City Council composed of 5 Theigns and 5 Commoners
+Gov't type | Provincial Governor and City Council composed of 5 Theigns and 5 Commoners
 
 
