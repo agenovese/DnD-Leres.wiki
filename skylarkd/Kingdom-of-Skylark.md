@@ -1,7 +1,7 @@
 # Kingdom Of Skylark
 
 
-Located in the south-western part of Leres' Eastern continent. Its four provinces and single protected territory extend from the Cairgon Ranges in the north, the ocean in the south and west and bordering on the wildlands of the united hordes in the east, covering 1.5 million square miles. Skylark's capital is the city of Skylark, and its two largest metropolitan areas are Skylark and Llurhore.
+Located in the south-western part of Leres' Eastern continent. Its four provinces and single protected territory extend from the Cairgon Ranges in the north, the ocean in the south and west and bordering on the wildlands of the united hordes in the east, covering 1.5 million square miles. Skylark's capital is the city of Skylark, and its two largest metropolitan areas are the Twin cities of Llurhore and O'anzitne, followed by the capital Skylark.
 
 The original peoples of Skylark are the humans of the plains to the northwest and the Elves of the southeastern forests. Originally friendly but distant neighbours, they joined together to fight off the goblinoid hordes from the eastern wildernesses of Grirong and, over time, became close allies and eventually formed a single united kingdom.
 
