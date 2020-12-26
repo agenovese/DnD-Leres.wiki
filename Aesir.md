@@ -1,5 +1,3 @@
-# The Aesir
-
 The Aesir are a group of gods, primarily worshipped by Humans and Halflings. They are primarily Neutral or Lawful good, though there are notable exceptions. The Aesir as a whole, and Odin in particular, are focused on delaying the prophecy of Ragnarok (the end of the world).
 
 
