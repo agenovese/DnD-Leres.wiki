@@ -2,5 +2,5 @@ Welcome to the Leres wiki!
 
 - [[Geography]]
 - [[Theology and Cosmology]]
-- Organizations (excluding govenments)
+- Organizations
 - People of Interest
