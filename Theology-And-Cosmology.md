@@ -7,7 +7,7 @@
     - [[Aesir]] (Human and Halfling Gods, Mostly LG/NG)
     - [[Vanir]] (Elven and Forest Gnomish Gods, Mostly CG/NG)
     - [[Dvergir]] (Dwarven and Rock Gnomish Gods, Mostly some variety of Neutral)
-    - Jotun (Giant Gods, Mostly some variety of Evil)
+    - [[Jotun]] (Giant Gods, Mostly some variety of Evil)
     - Valkyre (Celestial Servants, Alignment depends on their Patron)
 
 # Cosmology
