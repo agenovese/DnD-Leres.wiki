@@ -4,4 +4,4 @@ Welcome to the Leres wiki!
 - [[Theology and Cosmology]]
 - Organizations
 - People of Interest
-- [[D&D Sources and Homebrew rules]]
+- [[Sources and Homebrew rules]]
