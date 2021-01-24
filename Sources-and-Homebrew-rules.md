@@ -11,6 +11,7 @@ Sourcebooks (Available via in-game compendium, just search for the title):
 
 Unearthed Arcana
 * [Revised Ranger](https://media.wizards.com/2016/dnd/downloads/UA_RevisedRanger.pdf)
+  *  This is superseded by the rules in Tasha's Cauldron, existing characters are grandfathered with the option to switch over
 
 Homebrew Rules:
 * [Thieves Cant](https://www.gmbinder.com/share/-LYAYrmHoy6ZUegzsgvp)
